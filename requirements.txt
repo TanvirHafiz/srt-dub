@@ -1,0 +1,5 @@
+gradio_client
+gradio
+pysrt
+pydub
+soundfile

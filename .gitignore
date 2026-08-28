@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+webui_runs/
+*_dubbed.wav
+*_dubbed_report.json
+*_intermediates/
